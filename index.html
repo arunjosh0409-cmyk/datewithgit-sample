@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Week 1 of Pregnancy</title>
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: #FFF5F5;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+        }
+        
+        /* Container */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header */
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px 0;
+            background: linear-gradient(135deg, #FFE8E8 0%, #FFF5F5 100%);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(215, 93, 110, 0.1);
+        }
+        
+        h1 {
+            color: #D35D6E;
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        
+        .subtitle {
+            color: #E88D7D;
+            font-size: 1.3rem;
+            font-weight: 400;
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        
+        /* Cards */
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+            justify-content: center;
+        }
+        
+        .card {
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(215, 93, 110, 0.12);
+            padding: 35px;
+            flex: 1;
+            min-width: 300px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 216, 216, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(215, 93, 110, 0.2);
+        }
+        
+        .card::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, #FFB8B8, #FFE8E8);
+        }
+        
+        .card h2 {
+            color: #D35D6E;
+            border-bottom: 2px solid #FFE8E8;
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+        
+        ul {
+            padding-left: 0;
+            list-style-type: none;
+        }
+        
+        li {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        li::before {
+            content: "•";
+            color: #D35D6E;
+            font-size: 1.5em;
+            position: absolute;
+            left: 0;
+            top: -2px;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: linear-gradient(135deg, rgba(255,232,232,0.8) 0%, rgba(255,245,245,0.8) 100%);
+            border-radius: 16px;
+            margin-top: 50px;
+            font-size: 1rem;
+            color: #777;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border: 1px solid rgba(255, 216, 216, 0.4);
+        }
+        
+        /* Products Section */
+        .products-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin: 40px 0;
+            box-shadow: 0 8px 30px rgba(215, 93, 110, 0.12);
+        }
+
+        .products-card h2 {
+            color: #D35D6E;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .product-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .product-link {
+            text-decoration: none;
+            color: #333;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .product-link:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-link img {
+            border-radius: 15px;
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        .product-link h3 {
+            color: #D35D6E;
+            font-weight: 600;
+            margin: 10px 0 5px;
+        }
+        
+        .product-link p {
+            color: #777;
+            font-size: 0.9rem;
+            margin: 0;
+            font-style: italic;
+        }
+
+        /* Decorative Elements */
+        .floral-divider {
+            text-align: center;
+            margin: 40px 0;
+            font-size: 24px;
+            color: #E88D7D;
+            letter-spacing: 15px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .card {
+                min-width: 100%;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Week 1 of Pregnancy</h1>
+            <p class="subtitle">Your journey begins – take care from Day One!</p>
+        </header>
+        
+        <div class="card-container">
+            <div class="card">
+                <h2>Doctor's Suggestions</h2>
+                <ul>
+                    <li>Start taking <strong>400-800 mcg of folic acid</strong> daily to prevent neural tube defects</li>
+                    <li>Completely avoid <strong>alcohol, smoking, and recreational drugs</strong></li>
+                    <li>Schedule a <strong>preconception checkup</strong> with your healthcare provider</li>
+                    <li>Begin tracking your <strong>menstrual cycle</strong> for better pregnancy monitoring</li>
+                    <li>Maintain a regular <strong>sleep schedule</strong> of 7-9 hours per night</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h2>Healthy Diet Plan</h2>
+                <ul>
+                    <li>Increase <strong>leafy green vegetables</strong> (spinach, kale) for folate</li>
+                    <li>Consume <strong>whole grains</strong> for sustained energy (oats, brown rice)</li>
+                    <li>Add <strong>lean proteins</strong> (chicken, fish, beans) for tissue development</li>
+                    <li>Stay hydrated with <strong>8-10 glasses of water</strong> daily</li>
+                    <li>Limit <strong>caffeine</strong> to less than 200mg per day</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="floral-divider">✿ ⁕ ✿</div>
+
+        <div class="products-card">
+            <h2>Recommended Products</h2>
+            <div class="product-links">
+                <a href="https://earthfirstorganic.com/products/organic-womens-once-daily?tw_source=google&tw_campaign=21528124304&gad_source=1&gad_campaignid=21521959434&gbraid=0AAAAA99klYINisebDazyhsNjPIg3SizXb&gclid=CjwKCAjwp_LDBhBCEiwAK7FnklzKIyLSb8SQieoaaNADLYo3iAF1VCDWcZ8cA9iGTTUkQtcNOy-BMRoCglYQAvD_BwE&variant=42492912861390" class="product-link" target="_blank">
+                    <img src="c:\Users\hp\Downloads\IMG-20250722-WA0013.jpg">
+                    <h3>Women's Multi Once Daily</h3>
+                    <p>Nourish Your Body, Nourish Your Earth</p>
+                </a>
+                <a href="https://www.amazon.in/Little-Miracle-Pregnancy-Milestones-Trimester/dp/B0CBSPSCY7/ref=sr_1_8?adgrpid=58677699293&dib=eyJ2IjoiMSJ9.IZi4nz7jY2xSmMffU8Svd-8UJqGjw--AQw_TB84kJ2IwEqzgF4lMtDMLIYgssqznljxxqy4otI1j8crhfpDw7GgrKkwUPqLuoFxDKG_8SdkXbMmLWK0PmgRVtZdVvocIP0oIZc_XwYZdHulC1TJikvVKtbvzlXU-flN170zJ9mBj4_TTWEn4jWlH56xCAa2tCemGyTd7mL3HtJgPJP6uK8569f1goc9hw267nccl3L_Eym80JSzs47DF-VxXlEoURu7uDrxhke1g34RJF8yRYt6-4oPhkh5B2Y2OEXVTIL4.x25SbTVLjg_36TwvV4vibRPxT6YJ9s9nN_7yxDySmSU&dib_tag=se&ext_vrnc=hi&hvadid=499029454680&hvdev=c&hvlocphy=9149398&hvnetw=g&hvqmt=b&hvrand=2758067968621423840&hvtargid=kwd-295328119147&hydadcr=1075_2319494&keywords=gifts+for+expectant+mothers&mcid=a4af9a1d35843cc495660d8ff9b0206c&qid=1753031114&sr=8-8" class="product-link" target="_blank">
+                    <img src="c:\Users\hp\Downloads\IMG-20250722-WA0012.jpg">
+                    <h3>Pregnancy journal records</h3>
+                    <p>Pregnancy Journal to Record your Pregnancy Journey </p>
+                </a>
+            </div>
+        </div>
+
+        <footer>
+            ⚠ Always consult your doctor before making health decisions.
+        </footer>
+    </div>
+</body>
+</html>
